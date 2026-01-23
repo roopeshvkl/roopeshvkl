@@ -7,6 +7,9 @@
     Interested in simulation intelligence and physics-based robotic systems.
     Published author at IEEE SIMPAR.
 
+  roopesh@machine:~s whereis roopesh
+    Jersey City, New Jersey, USA
+
   roopesh@machine:~$ ls education
     MS Robotics                          SUNY Buffalo         Aug 2023 - May 2025
     BEng Electronics & Communications    Anna University      Aug 2015 - May 2019
