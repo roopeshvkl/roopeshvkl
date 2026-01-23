@@ -10,5 +10,9 @@
   $ls education
     MS Robotics      State University of New York at Buffalo      Aug 2023 - May 2025
     BEng Electronics & Communications      Anna University      Aug 2015 - May 2019
+
+  roopesh@machine:~$ ls education
+    MS Robotics                          SUNY Buffalo         Aug 2023 - May 2025
+    BEng Electronics & Communications    Anna University      Aug 2015 - May 2019
     
 ```
