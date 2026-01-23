@@ -2,10 +2,10 @@
 
 ```bash
   roopesh@machine:~$ whoami
-    Experienced software engineer with a strong foundation in system design and distributed systems.
-    Hands-on research experience on an autonomous excavator across perception, integration, and autonomy.
-    Interested in simulation intelligence and physics-based robotic systems.
-    Published author at IEEE SIMPAR.
+      Experienced software engineer with a strong foundation in system design and distributed systems.
+      Hands-on research experience on an autonomous excavator across perception, integration, and autonomy.
+      Interested in simulation intelligence and physics-based robotic systems.
+      Published author at IEEE SIMPAR.
 
   roopesh@machine:~s whereis roopesh
     Jersey City, New Jersey, USA
