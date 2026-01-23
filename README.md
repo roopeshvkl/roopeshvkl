@@ -17,4 +17,4 @@
 ```
 
 <h2> Skills </h2>
-<h1> Project </h1>
+<h2> Projects </h2>
