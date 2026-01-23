@@ -7,9 +7,7 @@
     Interested in simulation intelligence and physics-based robotic systems.
     Published author at IEEE SIMPAR.
 
-  $ls education
-    MS Robotics      State University of New York at Buffalo      Aug 2023 - May 2025
-    BEng Electronics & Communications      Anna University      Aug 2015 - May 2019
+  ![Terminal Snapshot](terminal.png)
 
   roopesh@machine:~$ ls education
     MS Robotics                          SUNY Buffalo         Aug 2023 - May 2025
