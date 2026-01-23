@@ -15,3 +15,6 @@
       BEng Electronics & Communications    Anna University      Aug 2015 - May 2019
     
 ```
+
+<h2> Skills </h2>
+<h1> Project </h1>
