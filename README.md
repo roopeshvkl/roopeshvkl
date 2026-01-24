@@ -34,7 +34,7 @@ LinkedIn: https://www.linkedin.com/in/roopeshvkumar/
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45" />
-  <img src="https://img.shields.io/badge/System%20Design-FFCA28?style=for-the-badge&logo=diagrams.net&logoColor=black" alt="system design" height="45"/>
+  <img src="https://img.shields.io/badge/System%20Design-FFCA28?style=for-the-badge" alt="system design" height="45"/>
 </p>
 
 ### 🤖 Robotics & Control Systems
