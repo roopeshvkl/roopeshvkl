@@ -24,6 +24,8 @@ LinkedIn: https://www.linkedin.com/in/roopeshvkumar/
 
 ```
 
+---
+
 <h2> Skills </h2>
 <div>
 <h3> 💻 Software Development (SDE) </h3>
