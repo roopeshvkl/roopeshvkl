@@ -19,9 +19,8 @@ drwxr-xr-x  MS_Robotics          SUNY_Buffalo      2023-2025
 drwxr-xr-x  BEng_Electronics     Anna_University   2015-2019
 
 roopesh@machine:~$ cat contact_info.txt
-Email: [Your Email]
-LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-GitHub: [github.com/yourusername](https://github.com/yourusername)
+Email: roopesh0831@gmail.com
+LinkedIn: https://www.linkedin.com/in/roopeshvkumar/
 
 ```
 
