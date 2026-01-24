@@ -26,9 +26,7 @@ LinkedIn: https://www.linkedin.com/in/roopeshvkumar/
 
 <h2> Skills </h2>
 <div>
-  ## 🛠 Skills
-
-### 💻 Software Development (SDE)
+<h3> 💻 Software Development (SDE) </h3>
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" alt="java" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="45" height="45"/>
