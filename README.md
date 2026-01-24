@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header"/>
+</p>
 <h1> Hi, I'm Roopesh </h1>
 
 ```shell
@@ -18,3 +21,7 @@
 
 <h2> Skills </h2>
 <h2> Projects </h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
