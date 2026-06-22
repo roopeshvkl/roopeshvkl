@@ -77,20 +77,63 @@ RVO2-based multi-agent collision avoidance + RL policy benchmarking (DQN-PER, DD
 
 ## Skills
 
-**Robotics & Autonomy**
-`ROS2` `ROS1` `SLAM` `FAST-LIO2` `GTSAM` `EKF` `OMPL` `MoveIt` `PCL` `CAN/J1939` `Probabilistic Robotics` `Multi-Sensor Fusion` `Motion Planning`
+### 🤖 Robotics & Autonomy
+<p align="left">
+  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/ROS1-22314E?style=for-the-badge&logo=ros&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/SLAM-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/FAST--LIO2-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/GTSAM-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/EKF%20Fusion-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/OMPL%20%2F%20MoveIt-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/CAN%2FJ1939-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/PCL-0078D4?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/Motion%20Planning-0078D4?style=for-the-badge" height="32"/>
+</p>
 
-**Edge ML & Inference**
-`TensorRT` `ONNX` `PyTorch` `OpenCV` `Vision Transformer (ViT)` `Reinforcement Learning` `Behavioral Cloning`
+### 🧠 Edge ML & Inference
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/Vision%20Transformer-blueviolet?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/Reinforcement%20Learning-blueviolet?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/Behavioral%20Cloning-blueviolet?style=for-the-badge" height="32"/>
+</p>
 
-**Systems & Infrastructure**
-`C++ (17/20)` `Python` `Rust` `Linux` `RTOS` `CUDA` `Docker` `CMake` `Git` `AWS`
+### 💻 Systems & Languages
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/RTOS-555555?style=for-the-badge" height="32"/>
+</p>
 
-**Simulation**
-`Unity3D` `AGX Dynamics` `Gazebo` `MATLAB/Simulink` `Foxglove`
+### 🎮 Simulation
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/AGX%20Dynamics-FF6B00?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/Gazebo-F58025?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/Foxglove-6B4EFF?style=for-the-badge" height="32"/>
+</p>
 
-**Distributed Systems (Production)**
-`Distributed Monitoring` `Stream Processing` `mTLS / TLS 1.3` `MySQL` `CI/CD` `Microservices`
+### 🏗️ Distributed Systems (Production)
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/Stream%20Processing-FF6B35?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/mTLS%20%2F%20TLS%201.3-2E86AB?style=for-the-badge" height="32"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-2E86AB?style=for-the-badge&logo=githubactions&logoColor=white" height="32"/>
+  <img src="https://img.shields.io/badge/Microservices-2E86AB?style=for-the-badge" height="32"/>
+</p>
 
 ---
 
